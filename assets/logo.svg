@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" role="img" aria-label="GenXis">
+  <defs>
+    <linearGradient id="gx-slash" x1="34" y1="226" x2="222" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A00"/>
+      <stop offset="32%" stop-color="#FF3B6B"/>
+      <stop offset="68%" stop-color="#FF00C8"/>
+      <stop offset="100%" stop-color="#FF00E5"/>
+    </linearGradient>
+    <linearGradient id="gx-top-left" x1="34" y1="30" x2="122" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="55%" stop-color="#2FA6FF"/>
+      <stop offset="100%" stop-color="#7B74FF"/>
+    </linearGradient>
+    <linearGradient id="gx-bottom-right" x1="138" y1="138" x2="222" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3E6C"/>
+      <stop offset="55%" stop-color="#FF5E3A"/>
+      <stop offset="100%" stop-color="#FF8C00"/>
+    </linearGradient>
+  </defs>
+  <!-- Top-left beveled wing -->
+  <path d="M36 30 L106 66 Q113 70 117 77 L128 96 L104 126 L36 30 Z" fill="url(#gx-top-left)"/>
+  <!-- Main diagonal slash (bottom-left to top-right) -->
+  <path d="M36 226 L151 74 Q157 66 165 61 L220 30 L105 182 Q99 190 91 195 L36 226 Z" fill="url(#gx-slash)"/>
+  <!-- Bottom-right beveled wing -->
+  <path d="M220 226 L150 190 Q143 186 139 179 L128 160 L152 130 L220 226 Z" fill="url(#gx-bottom-right)"/>
+</svg>

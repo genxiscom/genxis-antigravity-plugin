@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wishbox": {
+      "url": "https://genxis.com/api/public/wishbox-mcp"
+    }
+  }
+}

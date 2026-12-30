@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "genxis",
+  "displayName": "GenXis",
+  "version": "1.0.0",
+  "description": "Build, edit, QA, host, and monetize GAVEL-verified websites, local directories, and web apps using GenXis Wishbox MCP tools.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Discover high-demand website opportunities and launch a verified Wishbox project",
+    "List my live Wishbox projects and audit their traffic, AEO score, and QA health",
+    "Remix my Wishbox site layout, generate an SVG logo, and patch copy at $0 cost"
+  ],
+  "author": {
+    "name": "GenXis",
+    "email": "support@genxis.com",
+    "url": "https://genxis.com"
+  },
+  "homepage": "https://genxis.com",
+  "repository": "https://github.com/genxiscom/genxis-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "genxis",
+    "wishbox",
+    "gavel",
+    "website-builder",
+    "web-apps",
+    "local-directory",
+    "ecommerce",
+    "domains",
+    "seo",
+    "aeo",
+    "mcp"
+  ]
+}
